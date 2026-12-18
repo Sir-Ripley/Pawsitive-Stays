@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import Script from 'next/script';
 
 export const metadata: Metadata = {
  title: 'Pawsitive Stays | Pet Parent QR Hotel Verification & AKC Deposit Network',
@@ -12,6 +13,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
  <html lang="en">
  <body className="antialiased selection:bg-amber-400 selection:text-slate-950">
  {children}
+ <Script src="https://quantumaffinitygravity.com/shared/qag-header.js" data-site="Pawsitive Stays" strategy="afterInteractive" />
  </body>
  </html>
  );
